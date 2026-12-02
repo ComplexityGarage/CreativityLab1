@@ -1,7 +1,7 @@
 # Soldering
-[Lutowanie - slajdy (PDF)](Lutowanie1.pdf)
-[Lutowanie - arytkuł (PDF)](Lutowanie.pdf)
-[Choinka - zestaw do samodzielnego montażu (PDF)](chionka.pdf)
+- [Lutowanie - slajdy (PDF)](Lutowanie1.pdf)
+- [Lutowanie - arytkuł (PDF)](Lutowanie.pdf)
+- [Choinka - zestaw do samodzielnego montażu (PDF)](chionka.pdf)
 
 # Geodesic Dome
 - [Geodesic dome - Wikipedia](https://en.wikipedia.org/wiki/Geodesic_dome)
