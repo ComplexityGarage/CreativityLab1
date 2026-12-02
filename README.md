@@ -1,5 +1,5 @@
 # Soldering
-- [Lutowanie - slajdy (PDF)](./Lutowanie.pdf?raw=true)
+- [Lutowanie - slajdy (PDF)](./Lutowanie.pdf)
 - [Lutowanie - arytkuł (PDF)](./Lutowanie2.pdf?raw=true)
 - [Choinka - zestaw do samodzielnego montażu (PDF)](./choinka.pdf?raw=true)
 
